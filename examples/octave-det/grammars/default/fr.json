@@ -1,0 +1,11 @@
+{
+    "tools": {
+        "octave.det": {
+            "title": "Calculer un déterminant",
+            "description": "Calcule le déterminant d’une matrice réelle carrée. Le champ value contient le résultat.",
+            "properties": {
+                "A": "Tableau non vide de lignes de nombres réels finis. Chaque ligne doit contenir autant de valeurs que la matrice a de lignes."
+            }
+        }
+    }
+}

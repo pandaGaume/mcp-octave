@@ -1,0 +1,11 @@
+{
+    "tools": {
+        "octave.det": {
+            "title": "Compute a determinant",
+            "description": "Compute the determinant of a real square matrix. The result is returned in value.",
+            "properties": {
+                "A": "A nonempty array of rows of finite real numbers. Each row must have as many entries as there are rows."
+            }
+        }
+    }
+}
