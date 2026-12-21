@@ -1,3 +1,10 @@
+[![@cyanmycelium/mcp-octave](https://img.shields.io/badge/npm-%40cyanmycelium%2Fmcp--octave-CB3837)](node/packages/mcp-octave/package.json) [![mcp-broker 1.18.0](docs/assets/mcp-broker-badge.svg)](https://github.com/pandaGaume/mcp-broker)
+
+<p align="center">
+  <img src="docs/assets/logo.png" alt="MCP Octave panda with a luminous matrix and an orange sine wave" width="180" />
+  <img src="docs/assets/mcp-broker-family.png" alt="MCP Broker Family" width="64" height="64" />
+</p>
+
 # mcp-octave
 
 This repository holds the TypeScript workspace and native library targets for the `mcp-octave` broker slot. The native provider connects to a local broker and exposes [641 tools](#tools-grammars-and-skill) through the CyanMycelium MCP server and embedded GNU Octave.

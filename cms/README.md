@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="../docs/assets/logo.png" alt="MCP Octave panda with a luminous matrix and an orange sine wave" width="180" />
+  <img src="../docs/assets/mcp-broker-family.png" alt="MCP Broker Family" width="64" height="64" />
+</p>
+
 # Octave node for Cyan Mycelium Studio
 
 `Math.Octave:calculate` registers one **Octave** node. In its property panel, choose **Function**.
