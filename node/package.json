@@ -1,0 +1,21 @@
+{
+    "name": "@cyanmycelium/mcp-octave-workspace",
+    "version": "0.1.0",
+    "description": "TypeScript workspace for the mcp-octave broker slot.",
+    "private": true,
+    "type": "module",
+    "engines": {
+        "node": ">=20.11.0"
+    },
+    "workspaces": [
+        "packages/*"
+    ],
+    "scripts": {
+        "install:octave": "powershell.exe -NoProfile -NonInteractive -File ./scripts/install-octave.ps1",
+        "build": "npm run build --workspace @cyanmycelium/mcp-octave",
+        "typecheck": "tsc -p tsconfig.json --noEmit"
+    },
+    "devDependencies": {
+        "typescript": "^5.4.0"
+    }
+}

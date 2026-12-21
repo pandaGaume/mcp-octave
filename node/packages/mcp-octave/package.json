@@ -1,0 +1,33 @@
+{
+    "name": "@cyanmycelium/mcp-octave",
+    "version": "0.1.0",
+    "description": "TypeScript entry point for the mcp-octave slot.",
+    "type": "module",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/pandaGaume/mcp-octave.git",
+        "directory": "node/packages/mcp-octave"
+    },
+    "homepage": "https://github.com/pandaGaume/mcp-octave#readme",
+    "bugs": {
+        "url": "https://github.com/pandaGaume/mcp-octave/issues"
+    },
+    "engines": {
+        "node": ">=20.11.0"
+    },
+    "sideEffects": false,
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js"
+        }
+    },
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "build": "tsc -p tsconfig.json"
+    }
+}
