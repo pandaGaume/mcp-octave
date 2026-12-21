@@ -2,6 +2,20 @@
     "name": "@cyanmycelium/mcp-octave",
     "version": "0.1.0",
     "description": "TypeScript entry point for the mcp-octave slot.",
+    "keywords": [
+        "mcp",
+        "model-context-protocol",
+        "mcp-broker",
+        "cyanmycelium",
+        "octave",
+        "gnu-octave",
+        "numerical-computing",
+        "linear-algebra",
+        "matrix",
+        "optimization",
+        "signal-processing",
+        "statistics"
+    ],
     "type": "module",
     "repository": {
         "type": "git",

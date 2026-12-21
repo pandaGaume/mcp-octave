@@ -1,0 +1,4 @@
+Generated with the built-in image_gen tool on a transparent background.
+Reference image from mcp-compute/docs/assets/logo.png.
+
+Adapt the supplied MCP Compute pixel-art panda for mcp-octave. Preserve the friendly full-body pose, dark navy outlines, cyan eyes and electric blue pixel highlights. Replace the chip with a glowing two-by-two matrix of four cyan squares enclosed by clearly visible square brackets. Replace the chest diagram with a single warm orange sine wave. Make a crisp square logo readable at 180 px, fully visible with transparent margins. Transparent background, no lettering or additional symbols.
